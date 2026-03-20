@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+
+### Use-Specific ###
+data/
+out_archive/
+out/
